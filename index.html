@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0c0908" />
+  <title>إلى يمامتي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="CSS/style.css" />
+</head>
+<body>
+
+  <div class="ambient-vignette" aria-hidden="true"></div>
+
+  <main class="experience-viewport">
+
+    <!-- Page 1: Envelope -->
+    <section id="envelopeStage" class="envelope-stage" aria-label="الظرف المختوم">
+      <div class="envelope-card">
+        <img src="Images/envelope.png" alt="ظرف رسالة معتّق" class="envelope-img" />
+        <div class="envelope-handwriting" aria-hidden="true">إلى يمامتي</div>
+        <button
+          type="button"
+          id="waxSealBtn"
+          class="wax-seal-btn"
+          aria-label="فتح الرسالة"
+        >
+          <span class="seal-glow" aria-hidden="true"></span>
+          <img src="Images/seal.png" alt="ختم شمعي" class="seal-img" />
+        </button>
+      </div>
+    </section>
+
+    <!-- Page 2: Letter -->
+    <section id="sheetStage" class="sheet-stage is-gone" aria-label="الرسالة">
+      <article id="sheetCard" class="sheet-card">
+        <div class="sheet-frame" aria-hidden="true"></div>
+
+        <div class="letter-body">
+          <p>إلى يمامة، تحيةً طيّبةً لا تُثقل، وسلاماً يلازم أيامكِ.</p>
+
+          <p>أما بعد، فإنّي لم أستفتح كتابي إليكِ بما يستفتح به الناسُ في مثل هذه المناسبات؛ فذاك كلامٌ أكل الدهرُ طراوته. غير أنّي وقفتُ عند الثامن والعشرين من كانون، فذكرتُ أنّ بين يديكِ عاماً قد تمّ، وخلفكِ عشرين عاماً قد مضت. وليس العمرُ ما يُعدّ من السنين، وإنما العمرُ ما يُحسن المرءُ استقباله؛ فمن طوى عاماً على نيّةٍ صادقة فقد ربح، ومن استقبل عاماً على خيرٍ فقد أصاب حظّه.</p>
+
+          <p>وقد وقفتُ عند اسمكِ وقوفَ المتأمّل؛ فـ«يمامة» طائرٌ ساكنُ الطبع، لطيفُ الألفة، لا يجهر بصوته جهرَ المستطير. وفيه معنىً أحسبه فيكِ: حضورٌ لا يُجهر به، وأثرٌ لا يذهب مع مرور الأيام. وبعضُ الناس كذلك؛ يُذكرون في الغيبة بخير، ويُستأنس بهم في الحضور، من غير أن يُطالبوا بأن يقولوا كلَّ ما في أنفسهم.</p>
+
+          <p>فأسأل الله أن يجعل عامكِ هذا عامَ خيرٍ وسكينة، وأن يمنحكِ من التوفيق ما تُدركين به ما تُحبين، ومن السكينة ما لا تزلّ معه النفسُ عند اشتداد الأيام. وليكن عامُكِ هذا عاماً لا يُشبه ما قبله، تُستقبل فيه الأيامُ بروحٍ راضية، وعينٍ لا تزال ترى في العمر معناه.</p>
+
+          <div class="letter-footer-meta">
+            <time class="letter-date letter-date--footer" datetime="2026-12-28">٢٨ كانون الأول ٢٠٢٦ - الأحد</time>
+            <span class="letter-signoff">مِن ع.</span>
+          </div>
+        </div>
+
+        <div class="candle-trigger-wrap">
+          <button
+            type="button"
+            id="openRoseBtn"
+            class="candle-btn"
+            aria-label="إطفاء الشمعة والانتقال إلى الورد"
+            title="إطفاء الشمعة"
+          >
+            <span class="candle-sprite" aria-hidden="true">
+              <span class="candle-halo" id="candleHalo"></span>
+              <span class="candle-base-shadow"></span>
+              <img
+                src="Images/candle.png"
+                alt=""
+                class="candle-img"
+                draggable="false"
+              />
+              <span class="candle-wax-glow" id="candleWaxGlow"></span>
+              <canvas id="candleFxCanvas" class="candle-fx-canvas"></canvas>
+            </span>
+          </button>
+          <p class="wish-hint" id="wishHint">تمني أمنية وبعدها انفخيها</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Page 3: Rose -->
+    <section id="rosePage" class="sheet-stage rose-stage is-gone" aria-label="باقة ورد">
+      <article class="sheet-card rose-card">
+        <div class="sheet-frame" aria-hidden="true"></div>
+
+        <div class="rose-content">
+          <button
+            type="button"
+            id="roseTouchBtn"
+            class="rose-touch"
+            aria-label="باقة ورد"
+            aria-expanded="false"
+            aria-controls="roseSecret"
+          >
+            <span class="rose-press">
+              <span class="rose-sway">
+                <img
+                  src="Images/roses.png"
+                  alt=""
+                  class="rose-img"
+                  draggable="false"
+                />
+              </span>
+            </span>
+          </button>
+
+          <p class="rose-wish-reply">
+            هذا الورد للورد، وأتمنالچ كل الموفقية والسعادة لأن من يوم عرفتچ وانتي يومية ضايجة
+          </p>
+        </div>
+
+        <p class="rose-secret" id="roseSecret" aria-hidden="true">
+          عندي فضول أعرف شتمنيتي 🫣
+        </p>
+
+        <div class="rose-trigger-wrap">
+          <button
+            type="button"
+            id="closeRoseBtn"
+            class="rose-back-btn icon-action-btn"
+            aria-label="العودة إلى الرسالة"
+            title="العودة إلى الرسالة"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3.5" y="6" width="17" height="12" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.45" />
+              <path d="M4.2 6.8L12 13.1l7.8-6.3" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </article>
+    </section>
+
+  </main>
+
+  <script src="JS/script.js"></script>
+</body>
+</html>
