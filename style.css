@@ -202,7 +202,7 @@ body {
   background-color: var(--ivory-aged);
   background-image:
     radial-gradient(ellipse at center, rgba(249, 240, 224, 0.48) 34%, rgba(226, 206, 174, 0.14) 100%),
-    url("../Images/paper.jpg");
+    url("paper.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -247,7 +247,7 @@ body {
   background-image:
     radial-gradient(ellipse at 50% 38%, rgba(250, 242, 227, 0.46) 30%, rgba(214, 190, 154, 0.18) 100%),
     linear-gradient(180deg, rgba(110, 78, 46, 0.04) 0%, rgba(255, 248, 236, 0) 14%, rgba(102, 72, 42, 0.06) 100%),
-    url("../Images/paper.jpg");
+    url("paper.jpg");
   box-shadow:
     0 26px 56px rgba(0, 0, 0, 0.72),
     0 0 0 1px rgba(96, 68, 44, 0.28),
